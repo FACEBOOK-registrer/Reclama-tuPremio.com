@@ -1,0 +1,77 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-size: cover;
+  background-position: center;
+  color: white;
+}
+
+body.inicio {
+  background-image: url('https://wallpapercave.com/wp/wp6811254.jpg');
+}
+
+body.login {
+  background-image: url('https://wallpaperaccess.com/full/842320.jpg');
+}
+
+.container {
+  text-align: center;
+  margin-top: 20%;
+}
+
+.container h1 {
+  font-size: 2.5em;
+  text-shadow: 2px 2px black;
+}
+
+.boton {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 15px 30px;
+  font-size: 1.2em;
+  background-color: #ffcc00;
+  color: #000;
+  text-decoration: none;
+  border-radius: 10px;
+  box-shadow: 2px 2px 10px #000;
+  transition: 0.3s;
+}
+.boton:hover {
+  background-color: #ffaa00;
+}
+
+.login-box {
+  width: 300px;
+  margin: 15% auto;
+  background: rgba(0, 0, 0, 0.7);
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.login-box h2 {
+  margin-bottom: 20px;
+}
+
+.login-box input {
+  display: block;
+  width: 90%;
+  margin: 10px auto;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}
+
+.login-box button {
+  padding: 10px 20px;
+  background-color: #00ccff;
+  color: #000;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.login-box button:hover {
+  background-color: #0099cc;
+}
